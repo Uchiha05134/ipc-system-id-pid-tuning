@@ -1,5 +1,7 @@
 # System Identification & PID Tuning of a Process Control Plant
 
+**[Interactive simulation](https://uchiha05134.github.io/Uchiha05134/projects/system-id.html)**
+
 Coursework project for **Industrial Process Control (EE-452)**, GIK Institute of Engineering
 Sciences & Technology — Muhammad Ahmed Shakeel (2020269), submitted to Dr. Dur-e-Zehra.
 Individual project.
